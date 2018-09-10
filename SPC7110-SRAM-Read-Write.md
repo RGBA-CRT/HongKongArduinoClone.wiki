@@ -17,7 +17,7 @@ SPC7110搭載カートリッジ（天外魔境Zeroなど）は、電源を入れ
 他のカセットのようにホットプラグできる方法がわかる方は是非教えてください. 
 
 -------------------
-# Warning of the SPC7110 Save-data
+# Warning for the SPC7110 Save-data
 The SPC7110 cartridge (such as Far East of Eden Zero) surely break Save-data when insert/remove the cartridge to dumper while turning on the power.
 So it is necessary to insert/remove the cartridge with the power off.
 
