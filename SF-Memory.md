@@ -26,18 +26,18 @@ Ver0.8からSFメモリカセットの吸出しに対応しました。
 ---
  * Detection of NP
      1. Install Clock Module. Don't insert cart yet.
-     1. Press Connect button.
+     1. Press [Connect] button.
      1. Insert NP cartridge and Press GetCartInfo.
-     1. If GameTitle isn't "MENU PROGRAM" it is an error. Retry from 1.
-     1. When Mapping is SF MEMORY MX15001, be displayed SFM button. Press it. Appear the Window like ScreenShot.
-     1. Press Detect SF2. Then the game in Game List is displayed. If error, go to 1
+     1. If "ROM Title" isn't "MENU PROGRAM" it is an error. Retry from (i.).
+     1. When Mapping is SF MEMORY MX15001, be displayed SFM button. Press it. Appear the window like screenshot.
+     1. Press [Detect SF2]. Then the game in "Game List" is displayed. If error, go to (i.)
      1. Dump
 
  * Dumping the Game
  
-     * Select the game and press Dump Game.
-     * If use the main window's DumpROM button, you can not dump with the correct size.
+     * Select the game and press [Dump Game].
+     * If use the main window's [DumpROM] button, you can not dump with the correct size.
 
  * Dumping the SRAM
-      * Select the game and press Switch Game.
-      * Press main window's DumpSRAM button.
+      * Select the game and press [Switch Game].
+      * Press main window's [DumpSRAM] button.
