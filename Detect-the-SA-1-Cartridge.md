@@ -1,3 +1,5 @@
+[English](https://github.com/RGBA-CRT/HongKongArduinoClone/wiki/Detect-the-SA-1-Cartridge#stable-connection-method-for-sa-1-cart)
+
 # 比較的安定する接続方法
 SA1カセットは認識が難しく、なかなかゲームタイトルが出ません。  
 具体的な解決方法はわかりませんが、以下の手順で接続すると安定する確率が高いように思われます。
