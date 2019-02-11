@@ -7,8 +7,8 @@ SA1カセットは認識が難しく、なかなかゲームタイトルが出�
 
 ## 前準備  
 * RST SWをRST by CICにする　　
-* 二股USBケーブルやACアダプタでArduinoに十分な電力を供給する  
-    スマホの5V2A充電器が良いらしい。 [ソースはsanni氏のwiki](https://github.com/sanni/cartreader/wiki/Dumping-SA1-cartridges)
+* ~~二股USBケーブルやACアダプタでArduinoに十分な電力を供給する  
+    スマホの5V2A充電器が良いらしい。 [ソースはsanni氏のwiki](https://github.com/sanni/cartreader/wiki/Dumping-SA1-cartridges)~~
 ## 接続
 1. ArduinoにUSBコネクタをさしこむ
 1. CIC STATが点灯していることを確認する
@@ -36,8 +36,8 @@ However, it seems that there is a high probability of stability when connecting 
 
 # Preparation
 * Set [RST SW] to [RST by CIC]
-* Provide sufficient power to Arduino with double power USB cable or AC adapter  
-   The smartphone's 5V2A charger seems to be good. ([from sanni's wiki](https://github.com/sanni/cartreader/wiki/Dumping-SA1-cartridges))
+* ~~Provide sufficient power to Arduino with double power USB cable or AC adapter  
+   The smartphone's 5V2A charger seems to be good. ([from sanni's wiki](https://github.com/sanni/cartreader/wiki/Dumping-SA1-cartridges))~~
 ## Connection
 1. Insert USB connector into Arduino
 1. Confirm that [CIC STAT LED] is lighted 
