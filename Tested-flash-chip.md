@@ -13,7 +13,7 @@
 | MX29LV320   | 32Mbit | TSOP48  | JDEC Standard 8/16bit (8bit mode)   | byte         | 3.3V ChipErase: 24.250 sec         |
 | MX29LV640   | 64Mbit | TSOP48  | JDEC Standard 8/16bit (8bit mode)   | byte         | 3.3V ChipErase: 20.328 sec         |
 | M29W320     | 32Mbit | TSOP48  |   | byte         | 3.3V [#8](https://github.com/RGBA-CRT/HongKongArduinoClone/issues/8)    
-| S29GL064N   | 32Mbit | TSOP48  |  Spansion with word write (8bit mode) | byte         | 3.3V [#8](https://github.com/RGBA-CRT/HongKongArduinoClone/issues/8)    
+| S29GL032N   | 32Mbit | TSOP48  |  Spansion with word write (8bit mode) | byte         | 3.3V [#8](https://github.com/RGBA-CRT/HongKongArduinoClone/issues/8)    
 
 <img width="867" height="334" alt="image" src="https://github.com/user-attachments/assets/0b9b7c22-6a24-4b9f-b462-1cc5cdecb776" />
 <img width="867" height="336" alt="image" src="https://github.com/user-attachments/assets/bc99081e-f18c-4571-9d73-4726616f849b" />
