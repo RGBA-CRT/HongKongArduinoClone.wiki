@@ -11,7 +11,7 @@
 | MX29F1610MC | 16Mbit | SOP44 | 128 bytes page write<br> + cmd mask A14 w/o A-1 shift | word         | HiROMの場合、Mapを適切に選ばないとDetectされない<br>要パスコン0.01uF, シールド, 拡張電源<br>WordProgram, 24.6KB/s, ChipErase: 0.109 sec [#10](https://github.com/RGBA-CRT/HongKongArduinoClone/issues/10) |
 | MX29F3211MC | 32Mbit | SOP44 | 128 bytes page write<br> + cmd mask A14 w/o A-1 shift | word         | 不安定<br>HiROMの場合、Mapを適切に選ばないとDetectされない<br>Program: 29.4KB/s, Chip Erase done! 0.125 sec |
 | MX29LV320   | 32Mbit | TSOP48  | JDEC Standard 8/16bit (8bit mode)   | byte         | 3.3V                               |
-| MX29LV640   | 64Mbit | TSOP48  | JDEC Standard 8/16bit (8bit mode)   | byte         | 3.3V                               |
+| MX29LV640   | 64Mbit | TSOP48  | JDEC Standard 8/16bit (8bit mode)   | byte         | 3.3V ChipErase: 20.328 sec         |
 | M29W320     | 32Mbit | TSOP48  |   | byte         | 3.3V [#8](https://github.com/RGBA-CRT/HongKongArduinoClone/issues/8)    
 
 <img width="867" height="334" alt="image" src="https://github.com/user-attachments/assets/0b9b7c22-6a24-4b9f-b462-1cc5cdecb776" />
